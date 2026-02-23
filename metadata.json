@@ -1,0 +1,5 @@
+{
+  "name": "Gasify",
+  "description": "A beginner-friendly USD to BTC converter with dynamic network fee calculation based on transaction volume.",
+  "requestFramePermissions": []
+}
